@@ -5,7 +5,7 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
 import ru.yandex.practicum.delivery.parcel.*;
 
-public class CalculatingTheCostOfParcelTest {
+public class CalculatingTest {
     private static StandardParcel standardParcel;
     private static FragileParcel fragileParcel;
     private static PerishableParcel perishableParcel;
